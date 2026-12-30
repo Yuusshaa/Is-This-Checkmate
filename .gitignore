@@ -1,0 +1,30 @@
+# Build and test output
+*.exe
+*.obj
+*.o
+*.pdb
+*.dll
+/build/
+/scores.txt
+/test-*/
+/previews/
+/*.png
+
+# Local progress and preferences
+/player.txt
+/matches.txt
+/continue.txt
+/settings.txt
+
+# Optional personal assets
+/assets/pieces.png
+
+# Editor and operating system files
+.vscode/
+.idea/
+.vs/
+*.user
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini

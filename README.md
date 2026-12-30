@@ -2,6 +2,16 @@
 
 An offline desktop chess game for Windows, written in C++17 with raylib. Play the built-in engine, share the board with another player, or practice with puzzles and interactive lessons.
 
+![Is This Checkmate? home screen](docs/screenshots/home.png)
+
+## Screenshots
+
+| Local match with clocks and a hint | Game review and move grading |
+| --- | --- |
+| [![Local multiplayer](docs/screenshots/local.png)](docs/screenshots/local.png) | [![Game review](docs/screenshots/review.png)](docs/screenshots/review.png) |
+
+[View game options and board themes](docs/screenshots/options.png)
+
 ## Build and play
 
 Use the Windows raylib distribution with w64devkit. The project was tested with raylib 6.2. The build expects `w64devkit\bin\g++.exe`, `raylib\src\raylib.h` and `raylib\src\libraylib.a` under `C:\raylib`. For another installation set `$env:RAYLIB_ROOT` to its root in PowerShell.
